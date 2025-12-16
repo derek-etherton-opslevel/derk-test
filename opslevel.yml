@@ -1,0 +1,70 @@
+# OpsLevel Service Catalog Descriptor
+# This file enables automatic service discovery, metadata declaration, and 
+# integration with OpsLevel's service maturity and compliance tracking systems.
+
+version: 1
+
+service:
+  # Service metadata
+  name: derk-test
+  description: Test repository for OpsLevel integration and service catalog demonstration
+  
+  # Service tier/criticality level
+  # Tier indicates the criticality of the service (tier_1 = most critical, tier_4 = least critical)
+  tier: tier_4
+  
+  # Lifecycle stage indicator
+  # Options: alpha, beta, production, maintenance, deprecated, end_of_life
+  lifecycle: development
+  
+  # Owner information - team or individual responsible for the service
+  owner: derek-etherton-opslevel
+  
+  # Primary programming language
+  language: python
+  
+  # Framework used
+  product: python
+  
+  # Repository links for service discoverability
+  repositories:
+    - name: main
+      url: https://github.com/derek-etherton-opslevel/derk-test
+      type: github
+      default_branch: main
+  
+  # Documentation links
+  documentation:
+    - name: README
+      url: https://github.com/derek-etherton-opslevel/derk-test/blob/main/README.md
+  
+  # Service tags for categorization and filtering
+  tags:
+    assign:
+      - key: environment
+        value: test
+      - key: type
+        value: demo
+      - key: project
+        value: opslevel-integration
+      - key: language
+        value: python
+  
+  # Dependency declarations for upstream and downstream services
+  # dependencies:
+  #   upstream: []
+  #   downstream: []
+  
+  # Contact methods and escalation channels for on-call support
+  # tools:
+  #   pager_duty:
+  #     service_id: ""
+  #   slack:
+  #     channels:
+  #       - name: ""
+  #         url: ""
+  
+  # Custom properties relevant to organizational standards and tooling
+  # properties:
+  #   custom_property_1: value1
+  #   custom_property_2: value2
