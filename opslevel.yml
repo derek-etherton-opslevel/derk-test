@@ -1,0 +1,36 @@
+# OpsLevel Service Configuration
+# This file defines service metadata for integration with OpsLevel's 
+# service catalog and maturity tracking system
+
+# Service name matching the repository identifier
+name: derk-test
+
+# Service owner - team alias or identifier from OpsLevel
+owner: platform-team
+
+# Service lifecycle stage
+lifecycle: production
+
+# Service tier - indicates criticality level
+tier: tier_3
+
+# Clear and concise description of the service purpose
+description: Test repository for OpsLevel integration and service catalog configuration
+
+# Tags for categorization and filtering
+tags:
+  - testing
+  - opslevel
+  - demo
+  - integration
+
+# Primary programming language
+language: python
+
+# Service aliases - multiple names the service is known by
+aliases:
+  - derk-test-service
+  - opslevel-test-repo
+
+# Framework information applicable to the service type
+framework: python
