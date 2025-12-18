@@ -1,0 +1,22 @@
+# OpsLevel Configuration
+# Documentation: https://docs.opslevel.com/docs/opslevel-yml
+
+version: 1
+
+service:
+  name: derk-test
+  description: "Test service repository"
+  language: python
+  tier: tier_4
+  lifecycle: production
+  
+  # Tags for categorization and filtering
+  tags:
+    - python
+    - test-service
+  
+  # Tools and integrations
+  tools:
+    - category: other
+      displayName: "GitHub Repository"
+      url: "https://github.com/derek-etherton-opslevel/derk-test"
